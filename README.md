@@ -222,6 +222,10 @@ To transition this platform from a medium-scale application to a large-scale, en
 * Leveraging the latest features in upcoming JDK releases (like advanced Vector Math and enhanced pattern matching) to optimize the backend processing of AI-driven patient queries and analytics, reducing overhead and improving inference speeds.
 ### 🏗️ Microservices Architecture
 * Decoupling the current monolithic structure into independent, scalable microservices (e.g., `Identity-Service`, `Booking-Service`, `Billing-Service`). This will utilize Spring Cloud API Gateways, Eureka Service Discovery, and Kafka message brokers to handle high-throughput traffic across global hospital branches.
+### 🔄 Agile Lifecycle & Continuous Delivery:
+* Transitioning the project management and deployment pipeline to a formal Agile/Scrum methodology. This includes establishing structured two-week sprint cycles, setting up automated CI/CD pipelines (via GitHub Actions) for zero-downtime rolling updates.
+### ☁️ Enterprise Cloud Deployment (AWS):
+* Migrating the platform infrastructure to a fully managed Amazon Web Services (AWS) ecosystem. This includes migrating the SQL database to Amazon RDS for automated backups, deploying the Spring Boot backend via AWS Elastic Beanstalk (EC2) for auto-scaling load management, and serving the React frontend globally utilizing Amazon S3 paired with the CloudFront CDN for sub-second load times.
 
 ---
 
